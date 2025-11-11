@@ -6,7 +6,7 @@ from loguru import logger
 from app.etl.fetch_traffic_data import fetch_traffic_data
 from app.api.send_to_backend import send_results_to_backend
 
-AI_API_URL = "http://127.0.0.1:9000/predict"
+AI_API_URL = "http://urban-model-server:9000/predict"
 
 def process_data():
     logger.info("🧠 Starting scheduled ETL + prediction cycle...")

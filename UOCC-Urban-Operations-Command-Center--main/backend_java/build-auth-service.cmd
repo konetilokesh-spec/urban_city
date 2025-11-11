@@ -13,7 +13,7 @@ if exist mvnw.cmd (
   echo mvnw.cmd not found, trying system mvn...
   mvn -pl auth_service -am clean package -DskipTests
 )
-
+ 
 if %ERRORLEVEL% NEQ 0 (
   echo Build failed with exit code %ERRORLEVEL%.
   popd
